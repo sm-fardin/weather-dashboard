@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather — Dhaka &amp; anywhere</title>
+<meta name="description" content="A small weather dashboard. Free Open-Meteo data, no API key needed. Built by SM Fardin as a JavaScript learning project.">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4a7a9e">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+<header class="wrap">
+  <p class="eyebrow">Weather dashboard · Learning project</p>
+  <h1>Weather</h1>
+  <p class="lede">Current weather and the next 3 days, from Open-Meteo — free, and no API key needed.</p>
+  <form id="search-form">
+    <label for="city">City</label>
+    <input id="city" type="text" value="Dhaka" autocomplete="off" placeholder="e.g. Dhaka, Chittagong, London">
+    <button type="submit">Search</button>
+  </form>
+  <p id="status" role="status"></p>
+</header>
+
+<main class="wrap">
+  <section id="current" class="card" hidden>
+    <h2 id="place"></h2>
+    <p class="temp"><span id="temp"></span>°C</p>
+    <p id="condition"></p>
+    <p class="details">Humidity <span id="humidity"></span>% · Wind <span id="wind"></span> km/h · Updated <span id="updated"></span></p>
+  </section>
+
+  <section id="forecast" class="card" hidden>
+    <h2>Next 3 days</h2>
+    <div id="days" class="days"></div>
+  </section>
+
+  <section id="hours" class="card" hidden>
+    <h2>Next 12 hours</h2>
+    <div id="hour-list" class="hours"></div>
+  </section>
+
+  <p id="error" class="error" role="alert" hidden></p>
+</main>
+
+<footer class="wrap">
+  <p>Data: <a href="https://open-meteo.com/">Open-Meteo</a> (free, no key). Built by SM Fardin as a JavaScript learning project — <a href="https://fardin6490.github.io/sm_fardin/">portfolio</a>.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
+</body>
+</html>

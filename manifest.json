@@ -1,0 +1,28 @@
+{
+  "name": "Weather Dashboard \u2014 SM Fardin",
+  "short_name": "Weather",
+  "description": "Weather Dashboard by SM Fardin, Dhaka, Bangladesh.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#4a7a9e",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
